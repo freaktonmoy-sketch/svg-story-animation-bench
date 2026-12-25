@@ -1,40 +1,31 @@
 {
   "title": "The Hilsa Heist",
   "lang": "en",
-  "voice": {"engine": "espeak", "voice": "en-us", "rate": 182},
-  "fallback": {"engine": "espeak", "voice": "en-us", "rate": 182},
+  "voice": {"engine": "kokoro", "voice": "af_heart", "speed": 1.18},
   "lead": 0.25,
   "gap": 0.12,
   "scene_gap": 0.16,
-  "end_hold": 1.14,
-  "music_gain": 0.28,
-  "fx_gain": 0.48,
-  "amb_gain": 0.25,
-  "no_whoosh": [],
-  "score": [
-    ["0", "waltz", 0.72],
-    ["heist", "tense", 0.88],
-    ["alley", "groove", 0.94],
-    ["L4", "triumph", 0.95]
-  ],
+  "end_hold": 1.2,
+  "music_style": "playful",
+  "music_volume": 0.5,
+  "music_seed": 7,
+  "fx_gain": 0.55,
   "sfx": [
-    ["L0%45", "plop", 0.55],
-    ["L1%35", "swish", 0.85],
-    ["L1%62", "hit", 0.82],
-    ["L1%78", "squeak", 0.7],
-    ["L2%55", "whip", 0.7],
-    ["L3%40", "splash", 0.95],
-    ["L3%48", "squeak", 0.75],
-    ["L4%25", "sparkle", 0.85]
-  ],
-  "amb": [
-    ["0", "alleye", "rain", 0.75]
+    ["L0%45", "pop", 0.7],
+    ["L1%35", "whoosh", 0.9],
+    ["L1%62", "thud", 0.85],
+    ["L1%78", "blip", 0.7],
+    ["L2%55", "swipe", 0.85],
+    ["L3%40", "whoosh", 0.95],
+    ["L3%48", "thud", 0.8],
+    ["L4%25", "sparkle", 0.9],
+    ["L4%60", "chime", 0.75]
   ],
   "lines": [
     {"scene": "home", "say": "Monsoon afternoon. Mitu serves hot fried hilsa beside Dadu.", "cap": "Mitu serves *fried hilsa* beside Dadu."},
-    {"scene": "heist", "say": "She turns—Bhutu snatches the fish!", "cap": "Bhutu *snatches* the fish!"},
+    {"scene": "heist", "say": "She turns, and Bhutu snatches the fish!", "cap": "Bhutu *snatches* the fish!"},
     {"scene": "heist", "say": "Spoon rattling, he bolts into the alley!", "cap": "*Bolts* into the wet goli!"},
-    {"scene": "alley", "say": "Rafi lunges—and skids on a puddle!", "cap": "Rafi *skids* on a puddle!"},
+    {"scene": "alley", "say": "Rafi lunges, and skids on a puddle!", "cap": "Rafi *skids* on a puddle!"},
     {"scene": "alley", "say": "Bhutu feasts while everyone laughs.", "cap": "Everyone *laughs* at the heist!"}
   ]
 }

@@ -20,8 +20,8 @@ export const STORY = {
   width: SHAPE.width,
   height: SHAPE.height,
   durationFrames: 450, // exact 15.0 seconds at 30 fps
-  // Voiceover skipped (story-animator uses ElevenLabs paid API).
-  audio: null as string | null,
+  // Local Kokoro-82M narration + ducked explainroo music + procedural SFX mixed to -14 LUFS.
+  audio: "audio/mix.wav" as string | null,
 };
 
 // Subtitles: [startFrame, endFrame, text]. Storybook captions synced to the visual beats.

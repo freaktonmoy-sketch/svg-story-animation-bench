@@ -1,58 +1,58 @@
 {
- "voice": "espeak:en-us",
- "total": 15.004,
- "scenes": [
-  {
-   "id": "home",
-   "start": 0.0,
-   "end": 4.31
-  },
-  {
-   "id": "heist",
-   "start": 4.31,
-   "end": 9.264
-  },
-  {
-   "id": "alley",
-   "start": 9.264,
-   "end": 15.004
-  }
- ],
- "lines": [
-  {
-   "i": 0,
-   "scene": "home",
-   "t": 0.25,
-   "d": 3.948,
-   "cap": "Mitu serves *fried hilsa* beside Dadu."
-  },
-  {
-   "i": 1,
-   "scene": "heist",
-   "t": 4.478,
-   "d": 2.152,
-   "cap": "Bhutu *snatches* the fish!"
-  },
-  {
-   "i": 2,
-   "scene": "heist",
-   "t": 6.75,
-   "d": 2.402,
-   "cap": "*Bolts* into the wet goli!"
-  },
-  {
-   "i": 3,
-   "scene": "alley",
-   "t": 9.432,
-   "d": 2.238,
-   "cap": "Rafi *skids* on a puddle!"
-  },
-  {
-   "i": 4,
-   "scene": "alley",
-   "t": 11.79,
-   "d": 2.075,
-   "cap": "Everyone *laughs* at the heist!"
-  }
- ]
+  "voice": "kokoro:af_heart",
+  "total": 13.995,
+  "scenes": [
+    {
+      "id": "home",
+      "start": 0,
+      "end": 4.18
+    },
+    {
+      "id": "heist",
+      "start": 4.18,
+      "end": 8.86
+    },
+    {
+      "id": "alley",
+      "start": 8.86,
+      "end": 13.995
+    }
+  ],
+  "lines": [
+    {
+      "i": 0,
+      "scene": "home",
+      "t": 0.25,
+      "d": 3.73,
+      "cap": "Mitu serves *fried hilsa* beside Dadu."
+    },
+    {
+      "i": 1,
+      "scene": "heist",
+      "t": 4.26,
+      "d": 2.09,
+      "cap": "Bhutu *snatches* the fish!"
+    },
+    {
+      "i": 2,
+      "scene": "heist",
+      "t": 6.47,
+      "d": 2.19,
+      "cap": "*Bolts* into the wet goli!"
+    },
+    {
+      "i": 3,
+      "scene": "alley",
+      "t": 8.94,
+      "d": 2.045,
+      "cap": "Rafi *skids* on a puddle!"
+    },
+    {
+      "i": 4,
+      "scene": "alley",
+      "t": 11.105,
+      "d": 1.69,
+      "cap": "Everyone *laughs* at the heist!"
+    }
+  ]
 }

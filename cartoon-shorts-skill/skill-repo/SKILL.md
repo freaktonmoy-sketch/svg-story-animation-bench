@@ -12,9 +12,8 @@ Every animation is keyed to the voice lines, so when a line is re-voiced or rewr
 ## What you need on the machine
 
 Run `python3 scripts/doctor.py` first. It checks:
-- **Node 22+** (built-in WebSocket), **Python 3.9+ with numpy**, **ffmpeg + ffprobe**
-- **Chrome or Chromium** (set `CHROME_PATH` if it is not in a standard place)
-- a voice: an `OPENAI_API_KEY` (best, about 1.5 US cents per minute of voice), or macOS `say`, or `espeak-ng` on Linux, or the user's own recordings
+- **Node 20+**, **ffmpeg + ffprobe**, **Chrome or Chromium** (set `CHROME_PATH` if needed)
+- **Kokoro-82M voice runtime** (free local neural TTS + procedural SFX/music ported from `explainroo`, cached once in `~/.cache/explainroo/runtime`)
 - internet the first time a page loads Google Fonts
 
 If something is missing, tell the user the exact install command for their system and stop until it is there.
@@ -152,9 +151,9 @@ for the user unless they explicitly ask, and then only with their own tools and 
 |---|---|
 | `engine/core.js`, `core.css` | timeline engine, scene helpers, captions, transitions, shake, grain |
 | `engine/styles/*.js` | style modules: `toon.js` + `fx.js` (comic), `anime.js`, `manga.js`, `paper.js`, `painted.js` |
-| `engine/audio.py` | voice (OpenAI, macOS say, espeak-ng, own recordings), timeline, synthesized score and effects, mix |
+| `engine/audio.mjs`, `engine/audio/` | local Kokoro-82M voiceover, timeline, explainroo procedural music & SFX, mix (-14 LUFS) |
 | `engine/render.mjs` | headless Chrome frames to MP4, stills, contact sheets; parallel workers (`WORKERS=4`) |
-| `engine/check_voice.py`, `kit.py` | voice check, upload kit |
+| `engine/kit.py` | upload kit |
 | `scripts/new_episode.py`, `scripts/doctor.py` | scaffold an episode, check the machine |
 | `templates/episode/` | the starting episode (text and shapes only) |
 | `examples/<style>/` | one short working episode per style |

@@ -1,0 +1,31 @@
+{
+  "duration": 15.0,
+  "voice": {
+    "voice": "af_heart",
+    "speed": 1.12,
+    "lines": [
+      { "start": 0.35, "text": "On a monsoon afternoon, Mitu serves steaming fried hilsa beside Dadu." },
+      { "start": 4.55, "text": "The moment she turns, Bhutu vaults in and snatches the fish!" },
+      { "start": 7.72, "text": "Spoon rattling, he bolts into the wet brick alley." },
+      { "start": 10.65, "text": "Rafi lunges and skids on a puddle, while everyone laughs." }
+    ]
+  },
+  "music": {
+    "style": "warm",
+    "volume": 0.48,
+    "seed": 3
+  },
+  "sfx": [
+    { "name": "pop", "t": 1.3, "gain": 0.7 },
+    { "name": "whoosh", "t": 3.95, "gain": 0.9 },
+    { "name": "thud", "t": 4.6, "gain": 0.85 },
+    { "name": "tick", "t": 4.82, "gain": 0.9 },
+    { "name": "tick", "t": 4.98, "gain": 0.75 },
+    { "name": "swipe", "t": 5.85, "gain": 0.85 },
+    { "name": "whoosh", "t": 9.85, "gain": 0.95 },
+    { "name": "thud", "t": 9.95, "gain": 0.8 },
+    { "name": "sparkle", "t": 11.45, "gain": 0.85 },
+    { "name": "chime", "t": 12.6, "gain": 0.75 }
+  ],
+  "sfxVolume": 1.0
+}
