@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Hilsa Heist — Line Art Animation</title>
+  <style>
+    :root {
+      --paper: #f7f3e9;
+      --ink: #1c1c1c;
+      --mat: #eae4d5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: var(--mat);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .card {
+      position: relative;
+      width: 1920px;
+      height: 1080px;
+      background: var(--paper);
+      overflow: hidden;
+    }
+    svg {
+      display: block;
+      width: 1920px;
+      height: 1080px;
+      color: var(--ink);
+    }
+    .pp { fill: var(--paper); }
+    .cap-bar {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 26px;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
+    }
+    .cap-text {
+      font-family: Georgia, "Palatino Linotype", serif;
+      font-style: italic;
+      font-size: 32px;
+      letter-spacing: 0.015em;
+      color: #24211c;
+      background: rgba(247, 243, 233, 0.88);
+      padding: 8px 26px;
+      border-top: 1.5px solid rgba(28, 28, 28, 0.25);
+      border-bottom: 1.5px solid rgba(28, 28, 28, 0.25);
+    }
+    .plate-title {
+      position: absolute;
+      left: 62px;
+      top: 38px;
+      font-family: Georgia, serif;
+      font-size: 20px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(28, 28, 28, 0.65);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <svg id="scene" viewBox="0 0 1920 1080" width="1920" height="1080"></svg>
+    <div class="plate-title">Fig. III — The Hilsa Heist · Dhaka, Monsoon Afternoon</div>
+    <div class="cap-bar"><div class="cap-text" id="cap"></div></div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
