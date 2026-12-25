@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Hilsa Heist — Cartoon Shorts (Comic Style)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Inter:wght@600;800&display=block">
+<link rel="stylesheet" href="../../engine/core.css">
+<style>
+  /* Override base 9:16 layout cleanly to 16:9 (1920x1080) for benchmark parity */
+  :root{--ink:#17111b;--paper:#fbf3e4;--gold:#ffb81c;--red:#e8343d;--sky:#4fb3ff;--green:#3ccf6e}
+  #v{width:1920px;height:1080px;background:#1b1630}
+  .scene>svg{width:1920px;height:1080px}
+  #vig{background:radial-gradient(ellipse 82% 72% at 50% 48%,transparent 58%,rgba(10,6,18,.48) 100%)}
+  #grain{opacity:.07}
+  #cap{
+    left:120px;right:120px;top:auto;bottom:34px;height:auto;
+    align-items:center;justify-content:center;
+    font:400 72px/1.05 var(--title);letter-spacing:.015em;
+    -webkit-text-stroke:14px var(--ink);paint-order:stroke fill;
+    filter:drop-shadow(0 7px 0 rgba(0,0,0,.55))
+  }
+  .word{
+    font:400 116px/1 var(--comic);letter-spacing:.04em;color:#ffe047;
+    -webkit-text-stroke:12px var(--ink);paint-order:stroke fill;
+    filter:drop-shadow(7px 9px 0 var(--ink))
+  }
+  .badge{
+    display:inline-block;background:var(--gold);color:var(--ink);
+    border:6px solid var(--ink);border-radius:14px;padding:8px 22px;
+    font:400 34px/1 var(--title);letter-spacing:.06em;
+    box-shadow:6px 6px 0 var(--ink);text-transform:uppercase
+  }
+</style>
+</head>
+<body>
+<div id="v">
+  <div id="world"></div>
+  <div id="flash"></div>
+  <div id="vig"></div>
+  <div id="grain"></div>
+  <div id="cap"></div>
+</div>
+<script src="timeline.js"></script>
+<script src="../../engine/styles/toon.js"></script>
+<script src="../../engine/styles/fx.js"></script>
+<script src="../../engine/core.js"></script>
+<script src="scenes.js"></script>
+<script>
+Short.start(async () => buildEpisode(document.getElementById('world'), Short),
+  {fonts: ['400 100px Anton', '400 100px Bangers', '800 30px Inter']});
+</script>
+</body>
+</html>

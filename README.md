@@ -13,9 +13,16 @@ Testing SVG-based 2D character story animation skills on the same story, format,
 | # | Skill | Folder | Stack | Voiceover | Output | Notes |
 |---|---|---|---|---|---|---|
 | 1 | [deenukhan/story-animator](https://github.com/deenukhan/story-animator) | [`story-animator/`](./story-animator/) | Remotion + React SVG + Google Fonts (Patrick Hand) | Skipped (ElevenLabs paid/credit API) | `story-animator/film/out/film.mp4` | Clean modular template (`story.ts` cues/camera + `kit/` helpers + `Film.tsx`). Fast local headless render. |
+| 2 | [Matteoikarieth96/cartoon-shorts-skill](https://github.com/Matteoikarieth96/cartoon-shorts-skill) | [`cartoon-shorts-skill/`](./cartoon-shorts-skill/) | Raw Chrome CDP + HTML/SVG (`toon.js` + `fx.js`, Comic/Cartoon style) + Anton/Bangers | Free local `espeak-ng` + synthesized music, rain ambience & SFX (`audio.py`) | `cartoon-shorts-skill/series/episodes/hilsa-heist/out/hilsa-heist.mp4` | Zero npm packages! Built-in halftone dots, starbursts, speed lines, sunburst rays & audio mixer. Default is 9:16; adapted copied `series/engine/` cleanly to 16:9 (`1920x1080`). |
 
 ## Preview Keyframes (story-animator)
 - `story-animator/film/out/look_inside.png` — Establishing monsoon interior with Mitu, Dadu, Bhutu on window sill, steaming fried hilsa
 - `story-animator/film/out/look_heist.png` — Bhutu vaulting onto the wooden dining table to snatch the fish
 - `story-animator/film/out/look_skid.png` — Rafi skidding on the rainwater puddle with lowered umbrella and rickshaw hood behind
 - `story-animator/film/out/look_end.png` — Bhutu triumphantly atop the red-brick wall while Mitu, Dadu, and Rafi laugh
+
+## Preview Keyframes (cartoon-shorts-skill — Cartoon / Comic)
+- `cartoon-shorts-skill/series/episodes/hilsa-heist/stills/t1.8.png` — Halftone monsoon interior with Mitu, Dadu, Bhutu watching, `DHAKA • MONSOON` badge
+- `cartoon-shorts-skill/series/episodes/hilsa-heist/stills/t5.8.png` — Bold comic `YOINK!` starburst + speed lines as Bhutu snatches the hilsa & spoon flies
+- `cartoon-shorts-skill/series/episodes/hilsa-heist/stills/t10.5.png` — `SPLASH!` starburst above Rafi skidding on the puddle while Bhutu vaults toward the brick wall
+- `cartoon-shorts-skill/series/episodes/hilsa-heist/stills/t13.5.png` — Spinning sunburst ending with Bhutu chewing on the wall, Rafi grinning, Mitu & Dadu laughing
