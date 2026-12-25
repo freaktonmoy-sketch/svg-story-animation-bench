@@ -1,2 +1,21 @@
-# svg-story-animation-bench
-Benchmark workspace for testing SVG-based 2D character story animation skills on the same 15s 16:9 Bangladeshi story.
+# SVG 2D Character Story Animation Skill Benchmark
+
+Testing SVG-based 2D character story animation skills on the same story, format, and duration to compare visual quality, animation fluidity, tooling, and efficiency.
+
+## Test Specification
+- **Story:** *The Hilsa Heist* (Bangladeshi monsoon afternoon: Mitu, Dadu, Bhutu the ginger-and-white deshi street cat, and Rafi)
+- **Format:** `16:9` (`1920x1080`)
+- **Duration:** `15 seconds` (`450 frames @ 30fps`)
+- **Voiceover rule:** Include voiceover only if the skill provides a free voiceover system; skip if it requires a paid API.
+
+## Tested Skills
+
+| # | Skill | Folder | Stack | Voiceover | Output | Notes |
+|---|---|---|---|---|---|---|
+| 1 | [deenukhan/story-animator](https://github.com/deenukhan/story-animator) | [`story-animator/`](./story-animator/) | Remotion + React SVG + Google Fonts (Patrick Hand) | Skipped (ElevenLabs paid/credit API) | `story-animator/film/out/film.mp4` | Clean modular template (`story.ts` cues/camera + `kit/` helpers + `Film.tsx`). Fast local headless render. |
+
+## Preview Keyframes (story-animator)
+- `story-animator/film/out/look_inside.png` — Establishing monsoon interior with Mitu, Dadu, Bhutu on window sill, steaming fried hilsa
+- `story-animator/film/out/look_heist.png` — Bhutu vaulting onto the wooden dining table to snatch the fish
+- `story-animator/film/out/look_skid.png` — Rafi skidding on the rainwater puddle with lowered umbrella and rickshaw hood behind
+- `story-animator/film/out/look_end.png` — Bhutu triumphantly atop the red-brick wall while Mitu, Dadu, and Rafi laugh
