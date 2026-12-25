@@ -1,11 +1,12 @@
 #!/usr/bin/env node
-// Local voiceover (Kokoro-82M) + procedural SFX & ducked music mixer ported from explainroo.
-// Replaces the legacy audio.py (espeak-ng / OpenAI TTS) and check_voice.py.
+// Local voiceover + procedural SFX & ducked music mixer ported from explainroo.
+//   - English & other languages: Kokoro-82M (default, ~/.cache/explainroo/runtime)
+//   - Bangla ("bn" / "bangla" / "bengali"): indic-tiny-tts-bengali (female / male, ~/.cache/indic-tiny-tts-bengali)
 //
 // Usage:
 //   node engine/audio.mjs episodes/<episode>
 //
-// Reads episodes/<episode>/short.json, generates Kokoro narration per line,
+// Reads episodes/<episode>/short.json, generates narration per line,
 // maps legacy/comic SFX names onto explainroo's synthesized SFX library,
 // mixes narration + auto-ducked music + calibrated SFX into audio/mix.wav (-14 LUFS),
 // and writes timeline.js + timeline.json for render.mjs.
@@ -14,10 +15,12 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
-import { pathToFileURL } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { renderSoundtrack, encodeWav } from "./audio/soundtrack.js";
+import { parseWav, toMono } from "./audio/pcm.js";
 import { SFX_INFO } from "./audio/sfx.js";
 
+const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const epDir = process.argv[2];
 if (!epDir) {
   console.error("Usage: node engine/audio.mjs episodes/<episode>");
@@ -56,6 +59,26 @@ const MUSIC_MAP = {
   tech: "tech",
 };
 
+const voiceCfg = cfg.voice || {};
+const lang = String(cfg.lang || cfg.language || voiceCfg.language || "en").trim().toLowerCase();
+const engine = String(voiceCfg.engine || "").trim().toLowerCase();
+const isBangla = ["bn", "bangla", "bengali"].includes(lang) || engine.startsWith("indic-tiny-tts");
+
+function trimMono(samples, sr, threshold = 0.004, keep = 0.04) {
+  const win = Math.max(1, Math.round(sr * 0.01));
+  const loud = (i) => {
+    let peak = 0;
+    for (let k = i; k < Math.min(samples.length, i + win); k++) peak = Math.max(peak, Math.abs(samples[k]));
+    return peak > threshold;
+  };
+  let a = 0;
+  while (a < samples.length && !loud(a)) a += win;
+  let b = samples.length - win;
+  while (b > a && !loud(b)) b -= win;
+  const pad = Math.round(sr * keep);
+  return samples.subarray(Math.max(0, a - pad), Math.min(samples.length, b + win + pad));
+}
+
 async function loadKokoro() {
   const cacheRoot = process.env.EXPLAINROO_CACHE || path.join(os.homedir(), ".cache", "explainroo");
   const runtimeDir = path.join(cacheRoot, "runtime");
@@ -76,30 +99,40 @@ async function loadKokoro() {
   return KokoroTTS.from_pretrained("onnx-community/Kokoro-82M-v1.0-ONNX", { dtype, device: "cpu" });
 }
 
-function trimMono(samples, sr, threshold = 0.004, keep = 0.04) {
-  const win = Math.max(1, Math.round(sr * 0.01));
-  const loud = (i) => {
-    let peak = 0;
-    for (let k = i; k < Math.min(samples.length, i + win); k++) peak = Math.max(peak, Math.abs(samples[k]));
-    return peak > threshold;
-  };
-  let a = 0;
-  while (a < samples.length && !loud(a)) a += win;
-  let b = samples.length - win;
-  while (b > a && !loud(b)) b -= win;
-  const pad = Math.round(sr * keep);
-  return samples.subarray(Math.max(0, a - pad), Math.min(samples.length, b + win + pad));
+function runBanglaBatch(lines, defaultVoice, defaultSeed = 0) {
+  const baseDir = process.env.INDIC_TINY_TTS_DIR || path.join(os.homedir(), ".cache", "indic-tiny-tts-bengali");
+  const py = path.join(baseDir, ".venv", "bin", "python");
+  const bridge = path.join(SCRIPT_DIR, "bangla_tts.py");
+  if (!fs.existsSync(py)) {
+    throw new Error(`indic-tiny-tts-bengali venv not found at ${py}.`);
+  }
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), "bn-tts-"));
+  const jobs = lines.map((l, i) => ({
+    text: String(l.say || "").trim(),
+    voice: l.voice || defaultVoice || "female",
+    seed: Number(l.seed ?? defaultSeed),
+    out: path.join(tmpDir, `line_${i}.wav`),
+  }));
+  const batchFile = path.join(tmpDir, "jobs.json");
+  fs.writeFileSync(batchFile, JSON.stringify(jobs, null, 2));
+  console.log(`Generating ${jobs.length} Bangla line(s) with indic-tiny-tts-bengali (voice=${defaultVoice})...`);
+  const res = spawnSync(py, [bridge, "--batch", batchFile], { stdio: "inherit" });
+  if (res.status !== 0) {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+    throw new Error("indic-tiny-tts-bengali synthesis failed");
+  }
+  return { tmpDir, jobs };
 }
 
-const voiceCfg = cfg.voice || {};
-const voiceName = voiceCfg.engine === "kokoro" ? (voiceCfg.voice || "af_heart") : (voiceCfg.voice?.includes("_") ? voiceCfg.voice : "af_heart");
+const voiceName = isBangla
+  ? (voiceCfg.voice || "female")
+  : (voiceCfg.engine === "kokoro" ? (voiceCfg.voice || "af_heart") : (voiceCfg.voice?.includes("_") ? voiceCfg.voice : "af_heart"));
 const speed = Number(voiceCfg.speed || 1.12);
 const lead = Number(cfg.lead ?? 0.25);
 const gap = Number(cfg.gap ?? 0.12);
 const sceneGap = Number(cfg.scene_gap ?? 0.16);
 const endHold = Number(cfg.end_hold ?? 1.2);
 
-const tts = await loadKokoro();
 const lines = cfg.lines || [];
 const voiceEntries = [];
 const voiceSpans = [];
@@ -110,17 +143,14 @@ const sceneMap = new Map();
 let cursor = lead;
 let prevScene = null;
 
-for (let i = 0; i < lines.length; i++) {
-  const l = lines[i];
+const pushLine = (i, l, trimmed, sr) => {
   if (prevScene !== null && l.scene !== prevScene) cursor += sceneGap;
   if (l.pause) cursor += Number(l.pause);
-  const raw = await tts.generate(String(l.say || "").trim(), { voice: l.voice || voiceName, speed: Number(l.speed || speed) });
-  const trimmed = trimMono(raw.audio, raw.sampling_rate);
-  const dur = trimmed.length / raw.sampling_rate;
+  const dur = trimmed.length / sr;
   const start = +cursor.toFixed(3);
   const end = +(start + dur).toFixed(3);
 
-  voiceEntries.push({ data: trimmed, sampleRate: raw.sampling_rate, start, gain: 1.0 });
+  voiceEntries.push({ data: trimmed, sampleRate: sr, start, gain: 1.0 });
   voiceSpans.push({ start, end });
   timelineLines.push({ i, scene: l.scene, t: start, d: +dur.toFixed(3), cap: l.cap ?? null });
 
@@ -132,6 +162,27 @@ for (let i = 0; i < lines.length; i++) {
   cursor = end + gap + Number(l.after || 0);
   prevScene = l.scene;
   console.log(`  L${i}  ${start.toFixed(2)} +${dur.toFixed(2)}s  [${l.scene}] ${l.cap || l.say}`);
+};
+
+if (isBangla) {
+  const { tmpDir, jobs } = runBanglaBatch(lines, voiceName, Number(voiceCfg.seed ?? 0));
+  try {
+    for (let i = 0; i < lines.length; i++) {
+      const wav = parseWav(fs.readFileSync(jobs[i].out).buffer);
+      const trimmed = trimMono(toMono(wav.channels), wav.sampleRate);
+      pushLine(i, lines[i], trimmed, wav.sampleRate);
+    }
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
+  }
+} else {
+  const tts = await loadKokoro();
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i];
+    const raw = await tts.generate(String(l.say || "").trim(), { voice: l.voice || voiceName, speed: Number(l.speed || speed) });
+    const trimmed = trimMono(raw.audio, raw.sampling_rate);
+    pushLine(i, l, trimmed, raw.sampling_rate);
+  }
 }
 
 const total = +(cursor - gap + endHold).toFixed(3);
@@ -141,7 +192,6 @@ const scenes = sceneOrder.map((id, idx) => {
   return { id, start: s.start, end: next ? next.start : total };
 });
 
-// Time expression resolver matching engine/core.js (e.g. L1%55, heist, alleye, 2.5)
 const resolveTime = (expr) => {
   const s = String(expr).trim();
   const num = Number(s);
@@ -163,7 +213,6 @@ const resolveTime = (expr) => {
   return 0;
 };
 
-// Map SFX cues to explainroo SFX_INFO
 const sfxCues = (cfg.sfx || [])
   .map((item) => {
     const [when, rawName, gain = 1] = item;
@@ -172,7 +221,6 @@ const sfxCues = (cfg.sfx || [])
   })
   .filter((c) => c.t >= 0 && c.t < total);
 
-// Pick explainroo music style from cfg.music_style or first score entry
 const firstMood = cfg.score?.[0]?.[1];
 const style = cfg.music_style || MUSIC_MAP[firstMood] || "playful";
 const music = { style, volume: Number(cfg.music_volume ?? 0.52), seed: Number(cfg.music_seed ?? 7) };
@@ -200,8 +248,9 @@ const ff = spawnSync("ffmpeg", [
 fs.rmSync(rawWav, { force: true });
 if (ff.status !== 0) throw new Error("ffmpeg loudnorm failed");
 
-const timeline = { voice: `kokoro:${voiceName}`, total, scenes, lines: timelineLines };
+const label = isBangla ? `indic-tiny-tts-bengali:${voiceName}` : `kokoro:${voiceName}`;
+const timeline = { voice: label, total, scenes, lines: timelineLines };
 fs.writeFileSync(path.join(EP, "timeline.json"), JSON.stringify(timeline, null, 2));
 fs.writeFileSync(path.join(EP, "timeline.js"), `window.TIMELINE = ${JSON.stringify(timeline)};\n`);
-console.log(`voice: kokoro ${voiceName}`);
+console.log(`voice: ${label}`);
 console.log(`total ${total.toFixed(2)} s -> ${finalWav}`);

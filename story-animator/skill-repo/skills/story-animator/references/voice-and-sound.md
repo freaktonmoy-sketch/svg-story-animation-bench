@@ -2,7 +2,8 @@
 
 This skill uses the local, free, zero-API-key voiceover and procedural sound system ported from [`vincentsch/explainroo`](https://github.com/vincentsch/explainroo):
 
-- **Voiceover:** **Kokoro-82M** (neural TTS running locally on CPU via `@huggingface/transformers` + `kokoro-js`, cached once under `~/.cache/explainroo/models`). Default voice: `af_heart` (warm storyteller).
+- **Voiceover (English & other languages):** **Kokoro-82M** (neural TTS running locally on CPU via `@huggingface/transformers` + `kokoro-js`, cached once under `~/.cache/explainroo/models`). Default voice: `af_heart` (warm storyteller).
+- **Voiceover (Bangla — `"language": "bn"`):** **`indic-tiny-tts-bengali`** (`sulabhkatiyar/indic-tiny-tts-bengali`, ONNX Runtime CPU, cached once under `~/.cache/indic-tiny-tts-bengali`). Supports `"voice": "female"` and `"voice": "male"` (global or per line).
 - **Music:** Built-in procedural stereo music (`audio/music.js`) — styles: `warm`, `upbeat`, `calm`, `tech`, `playful`. Automatically ducked **-8 dB** under narration.
 - **Sound effects:** Built-in calibrated procedural SFX (`audio/sfx.js`): `pop`, `click`, `whoosh`, `swipe`, `tick`, `type`, `ding`, `chime`, `thud`, `scribble`, `chalk`, `rise`, `sparkle`, `blip`, `error`.
 - **Mastering:** Mixed to 48 kHz stereo PCM WAV and loudness-normalized with `ffmpeg` to **-14 LUFS / -1 dBTP**.

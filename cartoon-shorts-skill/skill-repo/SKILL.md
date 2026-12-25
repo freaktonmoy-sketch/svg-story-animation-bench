@@ -13,7 +13,8 @@ Every animation is keyed to the voice lines, so when a line is re-voiced or rewr
 
 Run `python3 scripts/doctor.py` first. It checks:
 - **Node 20+**, **ffmpeg + ffprobe**, **Chrome or Chromium** (set `CHROME_PATH` if needed)
-- **Kokoro-82M voice runtime** (free local neural TTS + procedural SFX/music ported from `explainroo`, cached once in `~/.cache/explainroo/runtime`)
+- **Kokoro-82M voice runtime** (free local neural TTS for English & other languages + procedural SFX/music ported from `explainroo`, cached once in `~/.cache/explainroo/runtime`)
+- **`indic-tiny-tts-bengali`** (free local ONNX TTS for Bangla when `"lang": "bn"` with `"voice": "female"` or `"male"`, cached once in `~/.cache/indic-tiny-tts-bengali`)
 - internet the first time a page loads Google Fonts
 
 If something is missing, tell the user the exact install command for their system and stop until it is there.
