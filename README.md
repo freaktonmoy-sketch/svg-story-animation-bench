@@ -15,6 +15,7 @@ Testing SVG-based 2D character story animation skills on the same story, format,
 | 1 | [deenukhan/story-animator](https://github.com/deenukhan/story-animator) | [`story-animator/`](./story-animator/) | Remotion + React SVG + Google Fonts (Patrick Hand) | Skipped (ElevenLabs paid/credit API) | `story-animator/film/out/film.mp4` | Clean modular template (`story.ts` cues/camera + `kit/` helpers + `Film.tsx`). Fast local headless render. |
 | 2 | [Matteoikarieth96/cartoon-shorts-skill](https://github.com/Matteoikarieth96/cartoon-shorts-skill) | [`cartoon-shorts-skill/`](./cartoon-shorts-skill/) | Raw Chrome CDP + HTML/SVG (`toon.js` + `fx.js`, Comic/Cartoon style) + Anton/Bangers | Free local `espeak-ng` + synthesized music, rain ambience & SFX (`audio.py`) | `cartoon-shorts-skill/series/episodes/hilsa-heist/out/hilsa-heist.mp4` | Zero npm packages! Built-in halftone dots, starbursts, speed lines, sunburst rays & audio mixer. Default is 9:16; adapted copied `series/engine/` cleanly to 16:9 (`1920x1080`). |
 | 3 | [JDhruv14/line-art-animation](https://github.com/JDhruv14/line-art-animation) | [`line-art-animation/`](./line-art-animation/) | Pure TypeScript + Vite + SVG (`lib/ink.ts` wobbly pen & open double-stroke limbs + `lib/gait.ts` walk solver) | None built in (skipped) | `line-art-animation/hilsa-heist/out/film.mp4` | Gorgeous editorial ink-on-paper architectural cutaway with muted spot colours, solved planted-foot gait, and deterministic CDP capture (`scripts/capture.ts`). |
+| 4 | [lcspaiva87/claude-svg-animation-skill](https://github.com/lcspaiva87/claude-svg-animation-skill) | [`claude-svg-animation-skill/`](./claude-svg-animation-skill/) | Zero-dep declarative JSON (`videoia-styles` — `desenho2d` / 2D Drawing) + `validate.mjs` + `frame.mjs` | None built in (`sons` SFX tokens only; VO skipped) | `claude-svg-animation-skill/hilsa-heist/out/film.mp4` | Dark desaturated flat vector, no black outlines, soft radial glows, film grain & vignette, static camera. 24 built-in styles; 29 tracks, 35.9 KB JSON, zero validation errors. |
 
 ## Preview Keyframes (story-animator)
 - `story-animator/film/out/look_inside.png` — Establishing monsoon interior with Mitu, Dadu, Bhutu on window sill, steaming fried hilsa
@@ -33,3 +34,9 @@ Testing SVG-based 2D character story animation skills on the same story, format,
 - `line-art-animation/hilsa-heist/out/look_heist.png` — Bhutu vaulting onto the wooden dining table as Mitu turns with the napkin
 - `line-art-animation/hilsa-heist/out/look_skid.png` — Rafi dropping his umbrella and skidding over the rainwater puddle with splash lines
 - `line-art-animation/hilsa-heist/out/look_end.png` — Bhutu chewing hilsa atop the brick wall while Mitu & Dadu laugh at the doorway threshold
+
+## Preview Keyframes (claude-svg-animation-skill — 2D Drawing / `desenho2d`)
+- `claude-svg-animation-skill/hilsa-heist/out/look_home.png` — Dark flat-vector monsoon cutaway with warm flickering lamp glow, Mitu, Dadu, and Bhutu on window sill
+- `claude-svg-animation-skill/hilsa-heist/out/look_heist.png` — Bhutu vaulting in a parabolic arc toward the steaming fried hilsa plate
+- `claude-svg-animation-skill/hilsa-heist/out/look_skid.png` — Rafi bracing over the splashing rainwater puddle with umbrella swung cleanly outward
+- `claude-svg-animation-skill/hilsa-heist/out/look_end.png` — Bhutu chewing atop the brick wall while Mitu & Dadu step onto the doorway threshold

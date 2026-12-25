@@ -1,0 +1,807 @@
+{
+  "version": 1,
+  "duration": 15,
+  "background": "#12151f",
+  "grain": true,
+  "vignette": true,
+  "svg": "<defs>\n  <radialGradient id='lampGlow' cx='0.5' cy='0.5' r='0.5'>\n    <stop offset='0' stop-color='#f3dfb0' stop-opacity='0.52'/>\n    <stop offset='0.45' stop-color='#f3dfb0' stop-opacity='0.18'/>\n    <stop offset='1' stop-color='#f3dfb0' stop-opacity='0'/>\n  </radialGradient>\n  <radialGradient id='doorGlow' cx='0.5' cy='0.5' r='0.5'>\n    <stop offset='0' stop-color='#f3dfb0' stop-opacity='0.36'/>\n    <stop offset='1' stop-color='#f3dfb0' stop-opacity='0'/>\n  </radialGradient>\n  <linearGradient id='skyMonsoon' x1='0' y1='0' x2='0' y2='1'>\n    <stop offset='0' stop-color='#121622'/>\n    <stop offset='0.6' stop-color='#1e273a'/>\n    <stop offset='1' stop-color='#2a354b'/>\n  </linearGradient>\n  <linearGradient id='wallRoom' x1='0' y1='0' x2='0' y2='1'>\n    <stop offset='0' stop-color='#2d3548'/>\n    <stop offset='1' stop-color='#3d475f'/>\n  </linearGradient>\n  <pattern id='lungiCheck' width='14' height='14' patternUnits='userSpaceOnUse'>\n    <rect width='14' height='14' fill='#2f4e78'/>\n    <rect width='14' height='3' fill='#1f3554'/>\n    <rect width='3' height='14' fill='#1f3554'/>\n    <rect x='6' y='6' width='2' height='8' fill='#7ea4d4' opacity='0.55'/>\n    <rect x='6' y='6' width='8' height='2' fill='#7ea4d4' opacity='0.55'/>\n  </pattern>\n  <clipPath id='winClip'><rect x='130' y='210' width='310' height='340' rx='6'/></clipPath>\n  <clipPath id='alleyClip'><rect x='960' y='0' width='960' height='860'/></clipPath>\n  <clipPath id='wallClip'><rect x='1530' y='652' width='390' height='208'/></clipPath>\n  <clipPath id='houseColClip'><rect x='960' y='0' width='126' height='295'/></clipPath>\n</defs><rect x='960' y='0' width='960' height='860' fill='url(#skyMonsoon)'/><path d='M960,540 L1090,540 L1090,415 L1220,415 L1220,470 L1355,470 L1355,390 L1525,390 L1525,480 L1680,480 L1680,425 L1825,425 L1825,505 L1920,505 L1920,860 L960,860 Z' fill='#1a2233'/><rect x='960' y='860' width='960' height='220' fill='#212028'/><g clip-path='url(#alleyClip)'><g id='rain_alley'><line x1='983' y1='-183' x2='975' y2='-149' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1080' y1='-52' x2='1072' y2='-18' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1177' y1='79' x2='1169' y2='113' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1274' y1='210' x2='1266' y2='244' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1371' y1='341' x2='1363' y2='375' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1468' y1='472' x2='1460' y2='506' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1565' y1='603' x2='1557' y2='637' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1662' y1='734' x2='1654' y2='768' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1759' y1='-195' x2='1751' y2='-161' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1856' y1='-64' x2='1848' y2='-30' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='993' y1='67' x2='985' y2='101' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1090' y1='198' x2='1082' y2='232' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1187' y1='329' x2='1179' y2='363' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1284' y1='460' x2='1276' y2='494' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1381' y1='591' x2='1373' y2='625' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1478' y1='722' x2='1470' y2='756' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1575' y1='853' x2='1567' y2='887' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1672' y1='-76' x2='1664' y2='-42' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1769' y1='55' x2='1761' y2='89' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1866' y1='186' x2='1858' y2='220' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1003' y1='317' x2='995' y2='351' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1100' y1='448' x2='1092' y2='482' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1197' y1='579' x2='1189' y2='613' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1294' y1='710' x2='1286' y2='744' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1391' y1='841' x2='1383' y2='875' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1488' y1='-88' x2='1480' y2='-54' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1585' y1='43' x2='1577' y2='77' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1682' y1='174' x2='1674' y2='208' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1779' y1='305' x2='1771' y2='339' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1876' y1='436' x2='1868' y2='470' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1013' y1='567' x2='1005' y2='601' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1110' y1='698' x2='1102' y2='732' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1207' y1='829' x2='1199' y2='863' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1304' y1='-100' x2='1296' y2='-66' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1401' y1='31' x2='1393' y2='65' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1498' y1='162' x2='1490' y2='196' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1595' y1='293' x2='1587' y2='327' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1692' y1='424' x2='1684' y2='458' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1789' y1='555' x2='1781' y2='589' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1886' y1='686' x2='1878' y2='720' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1023' y1='817' x2='1015' y2='851' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1120' y1='-112' x2='1112' y2='-78' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1217' y1='19' x2='1209' y2='53' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1314' y1='150' x2='1306' y2='184' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1411' y1='281' x2='1403' y2='315' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1508' y1='412' x2='1500' y2='446' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1605' y1='543' x2='1597' y2='577' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1702' y1='674' x2='1694' y2='708' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1799' y1='805' x2='1791' y2='839' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1896' y1='-124' x2='1888' y2='-90' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1033' y1='7' x2='1025' y2='41' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1130' y1='138' x2='1122' y2='172' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1227' y1='269' x2='1219' y2='303' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1324' y1='400' x2='1316' y2='434' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1421' y1='531' x2='1413' y2='565' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1518' y1='662' x2='1510' y2='696' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1615' y1='793' x2='1607' y2='827' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1712' y1='-136' x2='1704' y2='-102' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1809' y1='-5' x2='1801' y2='29' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1906' y1='126' x2='1898' y2='160' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1043' y1='257' x2='1035' y2='291' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1140' y1='388' x2='1132' y2='422' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1237' y1='519' x2='1229' y2='553' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1334' y1='650' x2='1326' y2='684' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1431' y1='781' x2='1423' y2='815' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1528' y1='-148' x2='1520' y2='-114' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1625' y1='-17' x2='1617' y2='17' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1722' y1='114' x2='1714' y2='148' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1819' y1='245' x2='1811' y2='279' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1916' y1='376' x2='1908' y2='410' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1053' y1='507' x2='1045' y2='541' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/><line x1='1150' y1='638' x2='1142' y2='672' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.28'/></g></g><rect x='960' y='0' width='126' height='295' fill='#5b2a3c'/><g clip-path='url(#houseColClip)'><rect x='956' y='8' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='1006' y='8' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='1056' y='8' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='975.8' y='38' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='1025.8' y='38' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='1075.8' y='38' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='956' y='68' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='1006' y='68' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='1056' y='68' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='975.8' y='98' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='1025.8' y='98' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='1075.8' y='98' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='956' y='128' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='1006' y='128' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='1056' y='128' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='975.8' y='158' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='1025.8' y='158' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='1075.8' y='158' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='956' y='188' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='1006' y='188' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='1056' y='188' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='975.8' y='218' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='1025.8' y='218' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='1075.8' y='218' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='956' y='248' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/><rect x='1006' y='248' width='44' height='24' rx='2' fill='#4c2231' opacity='0.58'/><rect x='1056' y='248' width='44' height='24' rx='2' fill='#6f3545' opacity='0.58'/></g><rect x='1530' y='652' width='390' height='208' fill='#64322b'/><g clip-path='url(#wallClip)'><rect x='1522' y='662' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1576' y='662' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1630' y='662' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1684' y='662' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1738' y='662' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1792' y='662' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1846' y='662' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1900' y='662' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1543.6' y='694' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1597.6' y='694' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1651.6' y='694' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1705.6' y='694' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1759.6' y='694' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1813.6' y='694' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1867.6' y='694' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1921.6' y='694' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1522' y='726' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1576' y='726' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1630' y='726' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1684' y='726' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1738' y='726' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1792' y='726' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1846' y='726' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1900' y='726' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1543.6' y='758' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1597.6' y='758' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1651.6' y='758' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1705.6' y='758' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1759.6' y='758' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1813.6' y='758' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1867.6' y='758' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1921.6' y='758' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1522' y='790' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1576' y='790' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1630' y='790' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1684' y='790' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1738' y='790' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1792' y='790' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1846' y='790' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1900' y='790' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1543.6' y='822' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1597.6' y='822' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1651.6' y='822' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1705.6' y='822' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1759.6' y='822' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1813.6' y='822' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/><rect x='1867.6' y='822' width='48' height='26' rx='2' fill='#522721' opacity='0.58'/><rect x='1921.6' y='822' width='48' height='26' rx='2' fill='#783c33' opacity='0.58'/></g><rect x='1522' y='642' width='398' height='16' rx='5' fill='#3e404a'/><g transform='translate(1418 806) scale(0.95)'>\n  <circle cx='-54' cy='0' r='44' fill='none' stroke='#161a24' stroke-width='9'/>\n  <circle cx='-54' cy='0' r='36' fill='none' stroke='#485468' stroke-width='2'/>\n  <circle cx='-54' cy='0' r='6' fill='#c9a342'/>\n  <circle cx='54' cy='0' r='44' fill='none' stroke='#161a24' stroke-width='9'/>\n  <circle cx='54' cy='0' r='36' fill='none' stroke='#485468' stroke-width='2'/>\n  <circle cx='54' cy='0' r='6' fill='#c9a342'/>\n  <rect x='-60' y='-46' width='120' height='30' rx='8' fill='#8c2f34'/>\n  <path d='M-64,-44 C-70,-142 -36,-184 0,-184 C36,-184 70,-142 64,-44 Z' fill='#287873'/>\n  <path d='M-58,-86 C-54,-138 -28,-166 0,-166 C28,-166 54,-138 58,-86 Z' fill='#8f3235'/>\n  <circle cx='0' cy='-124' r='18' fill='#cfa032'/>\n  <circle cx='0' cy='-124' r='8' fill='#b84c70'/>\n  <circle cx='-28' cy='-112' r='8' fill='#cfa032'/>\n  <circle cx='28' cy='-112' r='8' fill='#cfa032'/>\n  <rect x='-52' y='-64' width='104' height='8' rx='4' fill='#2f6b47'/>\n</g><g transform='translate(1242 878)'>\n  <ellipse cx='0' cy='0' rx='118' ry='16' fill='#3e556e' opacity='0.78'/>\n  <g id='ripple'><ellipse cx='0' cy='-1' rx='36' ry='6' fill='none' stroke='#9fb4d8' stroke-width='2.5'/></g>\n  <g id='splash'>\n    <line x1='-18' y1='-4' x2='-46' y2='-34' stroke='#9fb4d8' stroke-width='4' stroke-linecap='round'/>\n    <line x1='-6' y1='-8' x2='-16' y2='-48' stroke='#9fb4d8' stroke-width='4' stroke-linecap='round'/>\n    <line x1='8' y1='-8' x2='20' y2='-46' stroke='#9fb4d8' stroke-width='4' stroke-linecap='round'/>\n    <line x1='22' y1='-4' x2='52' y2='-30' stroke='#9fb4d8' stroke-width='4' stroke-linecap='round'/>\n  </g>\n</g><rect x='0' y='0' width='960' height='860' fill='url(#wallRoom)'/><rect x='0' y='668' width='960' height='192' fill='#3b2d26'/><rect x='0' y='860' width='960' height='220' fill='#2c201b'/><g id='door_light'><circle cx='980' cy='600' r='260' fill='url(#doorGlow)'/></g><rect x='940' y='288' width='22' height='572' rx='4' fill='#4a3428'/><rect x='932' y='280' width='156' height='18' rx='4' fill='#4a3428'/><g id='lamp_glow'><circle cx='510' cy='210' r='340' fill='url(#lampGlow)'/></g><rect x='507' y='0' width='6' height='176' fill='#1c2130'/><path d='M482,176 L538,176 L552,202 L468,202 Z' fill='#2b3142'/><circle cx='510' cy='208' r='16' fill='#f3dfb0'/><rect x='116' y='196' width='338' height='368' rx='10' fill='#4a3428'/><g clip-path='url(#winClip)'>\n  <rect x='130' y='210' width='310' height='340' fill='url(#skyMonsoon)'/>\n  <path d='M130,470 L215,430 L315,455 L440,418 L440,550 L130,550 Z' fill='#182030'/>\n  <g id='rain_win'><line x1='149' y1='-183' x2='141' y2='-157' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='246' y1='-52' x2='238' y2='-26' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='343' y1='79' x2='335' y2='105' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='440' y1='210' x2='432' y2='236' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='217' y1='-119' x2='209' y2='-93' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='314' y1='12' x2='306' y2='38' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='411' y1='143' x2='403' y2='169' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='188' y1='-186' x2='180' y2='-160' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='285' y1='-55' x2='277' y2='-29' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='382' y1='76' x2='374' y2='102' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='159' y1='207' x2='151' y2='233' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='256' y1='-122' x2='248' y2='-96' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='353' y1='9' x2='345' y2='35' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='130' y1='140' x2='122' y2='166' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='227' y1='-189' x2='219' y2='-163' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='324' y1='-58' x2='316' y2='-32' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='421' y1='73' x2='413' y2='99' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='198' y1='204' x2='190' y2='230' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='295' y1='-125' x2='287' y2='-99' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='392' y1='6' x2='384' y2='32' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='169' y1='137' x2='161' y2='163' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='266' y1='-192' x2='258' y2='-166' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='363' y1='-61' x2='355' y2='-35' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='140' y1='70' x2='132' y2='96' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='237' y1='201' x2='229' y2='227' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/><line x1='334' y1='-128' x2='326' y2='-102' stroke='#9fb4d8' stroke-width='2' stroke-linecap='round' opacity='0.35'/></g>\n</g><rect x='190' y='210' width='8' height='340' fill='#4a3428'/>\n  <rect x='252' y='210' width='8' height='340' fill='#4a3428'/>\n  <rect x='314' y='210' width='8' height='340' fill='#4a3428'/>\n  <rect x='376' y='210' width='8' height='340' fill='#4a3428'/>\n  <rect x='130' y='376' width='310' height='10' fill='#4a3428'/>\n  <rect x='106' y='546' width='358' height='22' rx='6' fill='#5c4031'/><ellipse cx='526' cy='862' rx='185' ry='14' fill='#000000' opacity='0.28'/><ellipse cx='768' cy='862' rx='54' ry='10' fill='#000000' opacity='0.28'/><g id='mitu_in_wrap'>\n  <g id='mitu_in_breath'>\n    <ellipse cx='408' cy='860' rx='46' ry='10' fill='#000000' opacity='0.3'/>\n    <rect x='374' y='674' width='68' height='176' rx='22' fill='#c79634'/>\n    <rect x='374' y='818' width='68' height='26' rx='6' fill='#5e212b'/>\n    <rect x='376' y='604' width='64' height='80' rx='22' fill='#5e212b'/>\n    <path d='M374,690 L432,608 L442,622 L386,706 Z' fill='#d6a43e'/>\n    <rect x='398' y='586' width='20' height='24' rx='8' fill='#d9a98c'/>\n    <circle cx='376' cy='568' r='16' fill='#1c181a'/>\n    <circle cx='408' cy='558' r='30' fill='#d9a98c'/>\n    <path d='M378,554 C378,524 438,524 438,554 C422,538 394,538 378,554 Z' fill='#1c181a'/>\n    <circle cx='418' cy='548' r='3.5' fill='#b8323e'/>\n    <g id='mitu_eyes_in'>\n      <circle cx='406' cy='560' r='4.5' fill='#f5f2eb'/><circle cx='407.5' cy='560' r='2.3' fill='#1c181a'/>\n      <circle cx='424' cy='560' r='4.5' fill='#f5f2eb'/><circle cx='425.5' cy='560' r='2.3' fill='#1c181a'/>\n    </g>\n    <path d='M409,572 Q415,577 421,572' stroke='#5e212b' stroke-width='2.6' fill='none' stroke-linecap='round'/>\n    <g id='mitu_arm_in'>\n      <rect x='424' y='620' width='62' height='18' rx='9' fill='#d9a98c'/>\n      <g id='napkin_in'><rect x='474' y='626' width='22' height='28' rx='4' fill='#ece6d8'/></g>\n    </g>\n  </g>\n</g><rect x='806' y='628' width='14' height='232' rx='5' fill='#4a3428'/>\n  <rect x='726' y='746' width='90' height='16' rx='4' fill='#5c4031'/>\n  <rect x='732' y='762' width='12' height='98' rx='4' fill='#4a3428'/><g id='dadu_in_wrap'>\n  <g id='dadu_in_breath'>\n    <path d='M734,740 L798,740 L798,772 L750,772 L746,852 L720,852 Z' fill='url(#lungiCheck)'/>\n    <rect x='738' y='608' width='64' height='142' rx='24' fill='#e6e1d5'/>\n    <circle cx='758' cy='568' r='28' fill='#d9a98c'/>\n    <path d='M732,562 C734,536 786,536 786,562 Z' fill='#dcd9d0'/>\n    <path d='M734,574 C736,600 768,602 778,574 Z' fill='#ebe8e1'/>\n    <circle cx='748' cy='566' r='7.5' fill='none' stroke='#3d3a36' stroke-width='2.2'/>\n    <circle cx='764' cy='566' r='7.5' fill='none' stroke='#3d3a36' stroke-width='2.2'/>\n    <circle cx='748' cy='566' r='2.5' fill='#1c181a'/>\n    <circle cx='764' cy='566' r='2.5' fill='#1c181a'/>\n    <rect x='702' y='636' width='52' height='18' rx='9' fill='#e6e1d5'/>\n    <rect x='692' y='618' width='16' height='24' rx='3' fill='#9e5838'/>\n  </g>\n</g><rect x='362' y='692' width='328' height='22' rx='6' fill='#5c4031'/>\n  <rect x='388' y='714' width='16' height='146' rx='4' fill='#4a3428'/>\n  <rect x='648' y='714' width='16' height='146' rx='4' fill='#4a3428'/><g id='plate_drop'>\n  <ellipse cx='526' cy='690' rx='56' ry='11' fill='#8e9aa6'/>\n  <ellipse cx='526' cy='687' rx='44' ry='7' fill='#c8d0d8'/>\n  <ellipse cx='544' cy='682' rx='22' ry='10' fill='#cf8734'/>\n  <ellipse cx='544' cy='680' rx='14' ry='5' fill='#e8b658'/>\n  <g id='stolen_slice'>\n    <ellipse cx='508' cy='681' rx='23' ry='10.5' fill='#cf8734'/>\n    <ellipse cx='508' cy='679' rx='15' ry='5.5' fill='#e8b658'/>\n  </g>\n  <g id='steam_grp'>\n    <path d='M512,664 Q504,648 512,632' stroke='#f3dfb0' stroke-width='3' fill='none' stroke-linecap='round' opacity='0.5'/>\n    <path d='M534,660 Q542,642 534,624' stroke='#f3dfb0' stroke-width='3' fill='none' stroke-linecap='round' opacity='0.45'/>\n  </g>\n</g><g id='spoon_rattle'>\n  <rect x='580' y='684' width='32' height='5' rx='2.5' fill='#bcc6cf'/>\n  <ellipse cx='618' cy='686.5' rx='9' ry='5' fill='#dce2e8'/>\n</g><g id='threshold_pair'>\n  <g transform='translate(972 860) scale(0.86)'>\n    <rect x='-28' y='-172' width='56' height='152' rx='18' fill='#c79634'/>\n    <rect x='-28' y='-42' width='56' height='22' rx='5' fill='#5e212b'/>\n    <rect x='-26' y='-226' width='52' height='66' rx='18' fill='#5e212b'/>\n    <circle cx='-24' cy='-256' r='13' fill='#1c181a'/>\n    <circle cx='0' cy='-264' r='24' fill='#d9a98c'/>\n    <path d='M-24,-268 C-24,-294 24,-294 24,-268 Z' fill='#1c181a'/>\n    <circle cx='8' cy='-272' r='3' fill='#b8323e'/>\n    <path d='M-4,-252 Q4,-243 12,-252' stroke='#5e212b' stroke-width='2.5' fill='none' stroke-linecap='round'/>\n  </g>\n  <g transform='translate(1038 860) scale(0.86)'>\n    <rect x='-26' y='-142' width='52' height='122' rx='10' fill='url(#lungiCheck)'/>\n    <rect x='-28' y='-238' width='56' height='118' rx='20' fill='#e6e1d5'/>\n    <circle cx='2' cy='-266' r='23' fill='#d9a98c'/>\n    <path d='M-20,-272 C-18,-292 22,-292 24,-272 Z' fill='#dcd9d0'/>\n    <path d='M-18,-258 C-16,-238 14,-238 18,-258 Z' fill='#ebe8e1'/>\n    <circle cx='22' cy='-172' r='7' fill='#9e5838'/>\n  </g>\n</g><g transform='translate(1430 858)'>\n  <g id='rafi_x'>\n    <g id='rafi_tilt'>\n      <ellipse cx='0' cy='2' rx='46' ry='9' fill='#000000' opacity='0.3'/>\n      <g id='rafi_leg_back'><rect x='-10' y='-116' width='20' height='114' rx='10' fill='#1d222b'/></g>\n      <g id='rafi_leg_front'><rect x='-10' y='-116' width='20' height='114' rx='10' fill='#282f3b'/></g>\n      <rect x='-28' y='-234' width='56' height='126' rx='20' fill='#4a5d3e'/>\n      <circle cx='0' cy='-264' r='27' fill='#d9a98c'/>\n      <path d='M-27,-268 C-27,-298 27,-298 27,-268 C14,-282 -14,-282 -27,-268 Z' fill='#1a1a22'/>\n      <circle cx='-9' cy='-262' r='3.5' fill='#f5f2eb'/><circle cx='-10' cy='-262' r='1.8' fill='#1a1a22'/>\n      <circle cx='8' cy='-262' r='3.5' fill='#f5f2eb'/><circle cx='7' cy='-262' r='1.8' fill='#1a1a22'/>\n      <g id='rafi_umb_arm'>\n        <rect x='14' y='-226' width='18' height='62' rx='9' fill='#4a5d3e'/>\n        <line x1='24' y1='-180' x2='24' y2='-358' stroke='#161a24' stroke-width='5' stroke-linecap='round'/>\n        <path d='M-56,-316 C-46,-372 46,-372 104,-316 Q64,-328 24,-316 Q-16,-328 -56,-316 Z' fill='#181c24'/>\n      </g>\n      <g id='rafi_arm_front'><rect x='-22' y='-220' width='18' height='68' rx='9' fill='#d9a98c'/></g>\n    </g>\n  </g>\n</g><g transform='translate(282 546)'>\n  <g id='bhutu_x'>\n    <g id='bhutu_y'>\n      <g id='bhutu_body'>\n        <g id='bhutu_tail'>\n          <path d='M-22,-18 C-40,-30 -44,-54 -26,-64' stroke='#c97338' stroke-width='8' fill='none' stroke-linecap='round'/>\n          <line x1='-35' y1='-32' x2='-29' y2='-37' stroke='#6e3614' stroke-width='4' stroke-linecap='round'/>\n          <line x1='-38' y1='-47' x2='-30' y2='-48' stroke='#6e3614' stroke-width='4' stroke-linecap='round'/>\n        </g>\n        <rect x='-24' y='-36' width='48' height='26' rx='13' fill='#c97338'/>\n        <ellipse cx='4' cy='-16' rx='16' ry='7' fill='#e8e0d5'/>\n        <rect x='-18' y='-14' width='8' height='16' rx='4' fill='#c97338'/>\n        <rect x='10' y='-14' width='8' height='16' rx='4' fill='#e8e0d5'/>\n        <circle cx='22' cy='-36' r='16' fill='#c97338'/>\n        <ellipse cx='28' cy='-31' rx='9' ry='7' fill='#e8e0d5'/>\n        <polygon points='28,-48 34,-62 38,-44' fill='#c97338'/>\n        <polygon points='10,-46 13,-61 18,-53 21,-57 24,-46' fill='#c97338'/>\n        <circle cx='18' cy='-38' r='3' fill='#f5d96e'/><circle cx='18.5' cy='-38' r='1.5' fill='#1c181a'/>\n        <circle cx='28' cy='-38' r='3' fill='#f5d96e'/><circle cx='28.5' cy='-38' r='1.5' fill='#1c181a'/>\n        <g id='cat_fish'>\n          <ellipse cx='42' cy='-28' rx='16' ry='7.5' fill='#cf8734'/>\n          <ellipse cx='42' cy='-29.5' rx='10' ry='3.5' fill='#e8b658'/>\n        </g>\n      </g>\n    </g>\n  </g>\n</g>",
+  "tracks": [
+    {
+      "target": "rain_win",
+      "easing": "linear",
+      "repeatUntil": 15,
+      "keyframes": [
+        {
+          "t": 0,
+          "y": 0
+        },
+        {
+          "t": 1,
+          "y": 260
+        }
+      ]
+    },
+    {
+      "target": "rain_alley",
+      "easing": "linear",
+      "repeatUntil": 15,
+      "keyframes": [
+        {
+          "t": 0,
+          "y": 0
+        },
+        {
+          "t": 1.2,
+          "y": 360
+        }
+      ]
+    },
+    {
+      "target": "lamp_glow",
+      "easing": "linear",
+      "repeatUntil": 15,
+      "keyframes": [
+        {
+          "t": 0,
+          "opacity": 1
+        },
+        {
+          "t": 0.4,
+          "opacity": 0.86
+        },
+        {
+          "t": 0.8,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "target": "door_light",
+      "easing": "linear",
+      "repeatUntil": 15,
+      "keyframes": [
+        {
+          "t": 0,
+          "opacity": 0.92
+        },
+        {
+          "t": 0.6,
+          "opacity": 0.76
+        },
+        {
+          "t": 1.2,
+          "opacity": 0.92
+        }
+      ]
+    },
+    {
+      "target": "steam_grp",
+      "easing": "linear",
+      "repeatUntil": 15,
+      "keyframes": [
+        {
+          "t": 0,
+          "y": 0,
+          "opacity": 0.6
+        },
+        {
+          "t": 1.4,
+          "y": -26,
+          "opacity": 0.08
+        }
+      ]
+    },
+    {
+      "target": "ripple",
+      "origin": [
+        0,
+        -1
+      ],
+      "easing": "ease-out",
+      "repeatUntil": 15,
+      "keyframes": [
+        {
+          "t": 0,
+          "scale": 0.5,
+          "opacity": 0.75
+        },
+        {
+          "t": 1.5,
+          "scale": 2.2,
+          "opacity": 0
+        }
+      ]
+    },
+    {
+      "target": "splash",
+      "origin": [
+        0,
+        0
+      ],
+      "easing": "ease-out",
+      "keyframes": [
+        {
+          "t": 0,
+          "opacity": 0,
+          "scale": 0.4
+        },
+        {
+          "t": 9.69,
+          "opacity": 0,
+          "scale": 0.4
+        },
+        {
+          "t": 9.75,
+          "opacity": 1,
+          "scale": 0.7
+        },
+        {
+          "t": 10.35,
+          "opacity": 0,
+          "scale": 1.4
+        }
+      ]
+    },
+    {
+      "target": "plate_drop",
+      "easing": "ease-in-out",
+      "keyframes": [
+        {
+          "t": 0,
+          "y": -48
+        },
+        {
+          "t": 1.5,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "target": "stolen_slice",
+      "easing": "linear",
+      "keyframes": [
+        {
+          "t": 0,
+          "opacity": 1
+        },
+        {
+          "t": 4.74,
+          "opacity": 1
+        },
+        {
+          "t": 4.75,
+          "opacity": 0
+        }
+      ]
+    },
+    {
+      "target": "cat_fish",
+      "easing": "linear",
+      "keyframes": [
+        {
+          "t": 0,
+          "opacity": 0
+        },
+        {
+          "t": 4.74,
+          "opacity": 0
+        },
+        {
+          "t": 4.75,
+          "opacity": 1
+        }
+      ]
+    },
+    {
+      "target": "spoon_rattle",
+      "origin": [
+        596,
+        686
+      ],
+      "easing": "ease-out",
+      "keyframes": [
+        {
+          "t": 0,
+          "x": 0,
+          "y": 0,
+          "rotate": 0
+        },
+        {
+          "t": 4.75,
+          "x": 0,
+          "y": 0,
+          "rotate": 0
+        },
+        {
+          "t": 5.05,
+          "x": 34,
+          "y": -26,
+          "rotate": 180
+        },
+        {
+          "t": 5.4,
+          "x": 64,
+          "y": 0,
+          "rotate": 360
+        }
+      ]
+    },
+    {
+      "target": "mitu_in_breath",
+      "origin": [
+        408,
+        860
+      ],
+      "easing": "ease-in-out",
+      "repeatUntil": 15,
+      "keyframes": [
+        {
+          "t": 0,
+          "scaleY": 1
+        },
+        {
+          "t": 1.5,
+          "scaleY": 1.016
+        },
+        {
+          "t": 3,
+          "scaleY": 1
+        }
+      ]
+    },
+    {
+      "target": "dadu_in_breath",
+      "origin": [
+        768,
+        860
+      ],
+      "easing": "ease-in-out",
+      "repeatUntil": 15,
+      "keyframes": [
+        {
+          "t": 0,
+          "scaleY": 1
+        },
+        {
+          "t": 1.7,
+          "scaleY": 1.014
+        },
+        {
+          "t": 3.4,
+          "scaleY": 1
+        }
+      ]
+    },
+    {
+      "target": "mitu_eyes_in",
+      "origin": [
+        415,
+        560
+      ],
+      "easing": "linear",
+      "repeatUntil": 15,
+      "keyframes": [
+        {
+          "t": 0,
+          "scaleY": 1
+        },
+        {
+          "t": 3.2,
+          "scaleY": 1
+        },
+        {
+          "t": 3.28,
+          "scaleY": 0.1
+        },
+        {
+          "t": 3.36,
+          "scaleY": 1
+        }
+      ]
+    },
+    {
+      "target": "mitu_arm_in",
+      "origin": [
+        426,
+        629
+      ],
+      "easing": "ease-in-out",
+      "keyframes": [
+        {
+          "t": 0,
+          "rotate": 22
+        },
+        {
+          "t": 3.1,
+          "rotate": 22
+        },
+        {
+          "t": 3.7,
+          "rotate": 0
+        },
+        {
+          "t": 4.85,
+          "rotate": 0
+        },
+        {
+          "t": 5.15,
+          "rotate": -48
+        }
+      ]
+    },
+    {
+      "target": "napkin_in",
+      "easing": "linear",
+      "keyframes": [
+        {
+          "t": 0,
+          "opacity": 0
+        },
+        {
+          "t": 3.2,
+          "opacity": 0
+        },
+        {
+          "t": 3.6,
+          "opacity": 1
+        },
+        {
+          "t": 4.9,
+          "opacity": 1
+        },
+        {
+          "t": 5.1,
+          "opacity": 0
+        }
+      ]
+    },
+    {
+      "target": "mitu_in_wrap",
+      "easing": "linear",
+      "keyframes": [
+        {
+          "t": 0,
+          "opacity": 1
+        },
+        {
+          "t": 11.15,
+          "opacity": 1
+        },
+        {
+          "t": 11.2,
+          "opacity": 0
+        }
+      ]
+    },
+    {
+      "target": "dadu_in_wrap",
+      "easing": "linear",
+      "keyframes": [
+        {
+          "t": 0,
+          "opacity": 1
+        },
+        {
+          "t": 11.15,
+          "opacity": 1
+        },
+        {
+          "t": 11.2,
+          "opacity": 0
+        }
+      ]
+    },
+    {
+      "target": "threshold_pair",
+      "easing": "ease-out",
+      "keyframes": [
+        {
+          "t": 0,
+          "opacity": 0,
+          "y": 18
+        },
+        {
+          "t": 11.15,
+          "opacity": 0,
+          "y": 18
+        },
+        {
+          "t": 11.7,
+          "opacity": 1,
+          "y": 0
+        }
+      ]
+    },
+    {
+      "target": "bhutu_tail",
+      "origin": [
+        -22,
+        -18
+      ],
+      "easing": "ease-in-out",
+      "repeatUntil": 15,
+      "keyframes": [
+        {
+          "t": 0,
+          "rotate": -10
+        },
+        {
+          "t": 0.65,
+          "rotate": 12
+        },
+        {
+          "t": 1.3,
+          "rotate": -10
+        }
+      ]
+    },
+    {
+      "target": "bhutu_x",
+      "easing": "linear",
+      "keyframes": [
+        {
+          "t": 0,
+          "x": 0
+        },
+        {
+          "t": 4,
+          "x": 0
+        },
+        {
+          "t": 4.75,
+          "x": 222
+        },
+        {
+          "t": 5.9,
+          "x": 420
+        },
+        {
+          "t": 9.8,
+          "x": 1060
+        },
+        {
+          "t": 11.1,
+          "x": 1365
+        },
+        {
+          "t": 15,
+          "x": 1365
+        }
+      ]
+    },
+    {
+      "target": "bhutu_y",
+      "easing": "linear",
+      "keyframes": [
+        {
+          "t": 0,
+          "y": 0
+        },
+        {
+          "t": 4,
+          "y": 0
+        },
+        {
+          "t": 4,
+          "y": 0
+        },
+        {
+          "t": 4.1,
+          "y": -43.1
+        },
+        {
+          "t": 4.3,
+          "y": -43.8
+        },
+        {
+          "t": 4.4,
+          "y": -38
+        },
+        {
+          "t": 4.5,
+          "y": -7.8
+        },
+        {
+          "t": 4.6,
+          "y": 46.9
+        },
+        {
+          "t": 4.8,
+          "y": 144
+        },
+        {
+          "t": 4.8,
+          "y": 142.6
+        },
+        {
+          "t": 5,
+          "y": 131.4
+        },
+        {
+          "t": 5.2,
+          "y": 141.1
+        },
+        {
+          "t": 5.4,
+          "y": 171.5
+        },
+        {
+          "t": 5.7,
+          "y": 238
+        },
+        {
+          "t": 5.9,
+          "y": 310
+        },
+        {
+          "t": 9.8,
+          "y": 310
+        },
+        {
+          "t": 9.8,
+          "y": 310
+        },
+        {
+          "t": 10,
+          "y": 185.4
+        },
+        {
+          "t": 10.2,
+          "y": 97.5
+        },
+        {
+          "t": 10.5,
+          "y": 29.8
+        },
+        {
+          "t": 10.7,
+          "y": 15.1
+        },
+        {
+          "t": 10.9,
+          "y": 37.2
+        },
+        {
+          "t": 11.1,
+          "y": 96
+        },
+        {
+          "t": 15,
+          "y": 96
+        }
+      ]
+    },
+    {
+      "target": "bhutu_body",
+      "origin": [
+        0,
+        0
+      ],
+      "easing": "ease-in-out",
+      "keyframes": [
+        {
+          "t": 0,
+          "scaleY": 1,
+          "scaleX": 1
+        },
+        {
+          "t": 3.6,
+          "scaleY": 1,
+          "scaleX": 1
+        },
+        {
+          "t": 3.95,
+          "scaleY": 0.84,
+          "scaleX": 1.1
+        },
+        {
+          "t": 4.35,
+          "scaleY": 1.12,
+          "scaleX": 0.94
+        },
+        {
+          "t": 4.75,
+          "scaleY": 0.88,
+          "scaleX": 1.08
+        },
+        {
+          "t": 5.1,
+          "scaleY": 1,
+          "scaleX": 1
+        }
+      ]
+    },
+    {
+      "target": "rafi_x",
+      "easing": "ease-out",
+      "keyframes": [
+        {
+          "t": 0,
+          "x": 120
+        },
+        {
+          "t": 5.8,
+          "x": 120
+        },
+        {
+          "t": 8.6,
+          "x": -130
+        },
+        {
+          "t": 9.7,
+          "x": -195
+        },
+        {
+          "t": 10.4,
+          "x": -222
+        }
+      ]
+    },
+    {
+      "target": "rafi_leg_front",
+      "origin": [
+        0,
+        -116
+      ],
+      "easing": "ease-in-out",
+      "repeatUntil": 10.4,
+      "keyframes": [
+        {
+          "t": 0,
+          "rotate": 0
+        },
+        {
+          "t": 0.25,
+          "rotate": 24
+        },
+        {
+          "t": 0.5,
+          "rotate": 0
+        },
+        {
+          "t": 0.75,
+          "rotate": -24
+        },
+        {
+          "t": 1,
+          "rotate": 0
+        }
+      ]
+    },
+    {
+      "target": "rafi_leg_back",
+      "origin": [
+        0,
+        -116
+      ],
+      "easing": "ease-in-out",
+      "repeatUntil": 10.4,
+      "keyframes": [
+        {
+          "t": 0,
+          "rotate": 0
+        },
+        {
+          "t": 0.25,
+          "rotate": -24
+        },
+        {
+          "t": 0.5,
+          "rotate": 0
+        },
+        {
+          "t": 0.75,
+          "rotate": 24
+        },
+        {
+          "t": 1,
+          "rotate": 0
+        }
+      ]
+    },
+    {
+      "target": "rafi_tilt",
+      "origin": [
+        0,
+        0
+      ],
+      "easing": "ease-in-out",
+      "keyframes": [
+        {
+          "t": 0,
+          "rotate": 0
+        },
+        {
+          "t": 8.8,
+          "rotate": 0
+        },
+        {
+          "t": 9.4,
+          "rotate": -10
+        },
+        {
+          "t": 9.75,
+          "rotate": 11
+        },
+        {
+          "t": 10.8,
+          "rotate": 0
+        }
+      ]
+    },
+    {
+      "target": "rafi_umb_arm",
+      "origin": [
+        24,
+        -220
+      ],
+      "easing": "ease-in-out",
+      "keyframes": [
+        {
+          "t": 0,
+          "rotate": 0
+        },
+        {
+          "t": 8.6,
+          "rotate": 0
+        },
+        {
+          "t": 9.2,
+          "rotate": 46
+        }
+      ]
+    },
+    {
+      "target": "rafi_arm_front",
+      "origin": [
+        -14,
+        -212
+      ],
+      "easing": "ease-in-out",
+      "keyframes": [
+        {
+          "t": 0,
+          "rotate": 0
+        },
+        {
+          "t": 8.8,
+          "rotate": 0
+        },
+        {
+          "t": 9.5,
+          "rotate": 52
+        },
+        {
+          "t": 10.2,
+          "rotate": 82
+        },
+        {
+          "t": 11.4,
+          "rotate": 12
+        }
+      ]
+    }
+  ],
+  "sons": [
+    {
+      "t": 4.75,
+      "som": "whoosh",
+      "volume": 0.8
+    },
+    {
+      "t": 5.05,
+      "som": "clique",
+      "volume": 0.65
+    },
+    {
+      "t": 9.75,
+      "som": "carimbo",
+      "volume": 0.75
+    },
+    {
+      "t": 11.2,
+      "som": "brilho",
+      "volume": 0.6
+    }
+  ]
+}
