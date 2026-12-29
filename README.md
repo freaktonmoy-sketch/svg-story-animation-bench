@@ -40,3 +40,16 @@ Selected SVG-based 2D character story animation skills kept after benchmarking o
   - `story-animator/chasing-horizons/out/look_4_10k.png` — First travel vlog in the misty green hills hitting `10,000 VIEWS`
   - `story-animator/chasing-horizons/out/look_5_finale.png` — One year later on a river *nouka* at sunset with Deba smiling proudly on video call
 
+### `story-animator/chasing-horizons-reel/` — Shita & Deba Portrait Reel (Bangla, 65s, 9:16)
+- **Format:** Native `9:16` (`1080x1920`, `30fps`, `65.0s`, H.264 + AAC) social media reel with larger characters, richer Bangladeshi props/details, and dynamic chunked **word-by-word pop-up Bangla subtitles** synced to the voiceover
+- **Characters:** **Shita** (`শিতা`, warm dusky complexion) & **Deba** (`দেবা`, handsome, salt-grey beard, spectacles)
+- **Language / Audio:** Bangla narration using `লো` past-tense endings (`ছিলো`, `নিলো`, `পড়লো`, `বানালো`, `এলো`, `উঠলো`) via `indic-tiny-tts-bengali` (`female`) + `explainroo` `warm` music & SFX (`-14 LUFS`, 48 kHz stereo) · `Hind Siliguri` subtitles
+- **Output:** [`story-animator/chasing-horizons-reel/out/film.mp4`](./story-animator/chasing-horizons-reel/out/film.mp4) (`24.4 MB`)
+- **Preview Keyframes:**
+  - `story-animator/chasing-horizons-reel/out/look_1_dream.png` — Dhaka dusk room with fairy lights, sotoronji rug, bills, coin jar, world map, bigger Shita, and dream cloud with Deba
+  - `story-animator/chasing-horizons-reel/out/look_2_deba.png` — Deba coding 24/7 with hands on RGB keyboard, dual monitors, PC tower, coffee mugs, sticky notes, and untouched red camera
+  - `story-animator/chasing-horizons-reel/out/look_3_quit.png` — Golden arched sunrise balcony doorway, wind chime, `DREAM BIG`, `DAY 1`, resignation envelope, ID badge, suitcase & Shita
+  - `story-animator/chasing-horizons-reel/out/look_4_10k.png` — Misty hills, village cottages, tea garden rows, bunting flags, Sajek/Sreemangal signpost, Shita vlogging & `10,000 VIEWS` card
+  - `story-animator/chasing-horizons-reel/out/look_5_finale.png` — Golden river sunset, *nouka* boat with canopy & *hariken*, lotus pads, *kashful* reeds, `১ বছর পর` banner & Deba video call
+
+
