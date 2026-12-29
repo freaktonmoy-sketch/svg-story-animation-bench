@@ -26,3 +26,17 @@ Selected SVG-based 2D character story animation skills kept after benchmarking o
 - `cartoon-shorts-skill/series/episodes/hilsa-heist/stills/t5.8.png` — Bold comic `YOINK!` starburst + speed lines as Bhutu snatches the hilsa & spoon flies
 - `cartoon-shorts-skill/series/episodes/hilsa-heist/stills/t10.5.png` — `SPLASH!` starburst above Rafi skidding on the puddle while Bhutu vaults toward the brick wall
 - `cartoon-shorts-skill/series/episodes/hilsa-heist/stills/t13.5.png` — Spinning sunburst ending with Bhutu chewing on the wall, Rafi grinning, Mitu & Dadu laughing
+
+## Additional Films
+
+### `story-animator/chasing-horizons/` — Shita & Deba (Bangla, 65s, 16:9)
+- **Characters:** **Shita** (`শিতা`, warm dusky complexion) & **Deba** (`দেবা`, handsome, salt-grey beard, spectacles)
+- **Language / Audio:** Bangla narration via `indic-tiny-tts-bengali` (`female`) + `explainroo` `warm` music & SFX (`-14 LUFS`, 48 kHz stereo) · `Hind Siliguri` subtitles
+- **Output:** [`story-animator/chasing-horizons/out/film.mp4`](./story-animator/chasing-horizons/out/film.mp4) (`1920x1080`, `30fps`, `65.0s`, H.264 + AAC)
+- **Preview Keyframes:**
+  - `story-animator/chasing-horizons/out/look_1_dream.png` — Dhaka dusk room with bills, coin jar, world map, Shita, and dream cloud with Deba
+  - `story-animator/chasing-horizons/out/look_2_deba.png` — Deba working 24/7 as a game developer on dual monitors with code & pixel game
+  - `story-animator/chasing-horizons/out/look_3_quit.png` — Sunrise resignation envelope & ID badge as Shita steps out with backpack and red camera
+  - `story-animator/chasing-horizons/out/look_4_10k.png` — First travel vlog in the misty green hills hitting `10,000 VIEWS`
+  - `story-animator/chasing-horizons/out/look_5_finale.png` — One year later on a river *nouka* at sunset with Deba smiling proudly on video call
+
