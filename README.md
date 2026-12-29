@@ -52,4 +52,12 @@ Selected SVG-based 2D character story animation skills kept after benchmarking o
   - `story-animator/chasing-horizons-reel/out/look_4_10k.png` — Misty hills, village cottages, tea garden rows, bunting flags, Sajek/Sreemangal signpost, Shita vlogging & `10,000 VIEWS` card
   - `story-animator/chasing-horizons-reel/out/look_5_finale.png` — Golden river sunset, *nouka* boat with canopy & *hariken*, lotus pads, *kashful* reeds, `১ বছর পর` banner & Deba video call
 
+### `story-animator/simu-dreams-reel/` — সীমু: স্বপ্নের কোনো শ্রেণিবিভাগ নেই (Bangla, 7m 24s, 9:16)
+- **Format:** Native `9:16` (`1080x1920`, `24fps`, `444s`, H.264 CRF 24 + AAC) social media long-story reel covering **all 10 scenes**
+- **Audio & Voices:** 51 multi-voice Bangla lines using `indic-tiny-tts-bengali` (`female` for Narrator/Simu/Ma/Health Worker/Woman/Girl, `male` for Baba/Husband/Family Elder, all past-tense endings converted to `লো`) + `explainroo` `warm` ducked music & SFX (`-14 LUFS`, 48 kHz stereo)
+- **Lip-sync & Subtitles:** Frame-accurate **audio-driven lip-sync** (`src/lipsync.json`, band-pass RMS speech envelope animating articulated mouths only on the active speaking character) + speaker-badged **word-by-word pop-up Bangla subtitles** (`Hind Siliguri`)
+- **Output:** [`story-animator/simu-dreams-reel/out/film.mp4`](./story-animator/simu-dreams-reel/out/film.mp4)
+- **Preview Keyframes:** `s01.png`–`s10.png` + `s10_end.png` in `story-animator/simu-dreams-reel/out/`
+
+
 
